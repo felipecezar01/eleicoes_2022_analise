@@ -1,0 +1,14 @@
+# Dados brutos (arquivos grandes)
+dados/
+
+# Ambiente virtual Python
+venv/
+
+# Arquivos de cache Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Variáveis de ambiente
+.env
